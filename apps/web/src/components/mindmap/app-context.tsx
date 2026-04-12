@@ -8,8 +8,8 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import type { AppState } from "@mindmap/shared";
 import { cloneMockNodes } from "@/components/mindmap/mock-data";
-import type { AppState } from "@/components/mindmap/types";
 
 interface AppContextType {
   state: AppState;
