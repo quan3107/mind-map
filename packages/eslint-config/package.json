@@ -1,0 +1,16 @@
+{
+  "name": "@mindmap/eslint-config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@eslint/js": "^9",
+    "@eslint/eslintrc": "^3",
+    "@typescript-eslint/eslint-plugin": "^8",
+    "@typescript-eslint/parser": "^8",
+    "eslint-config-next": "15.5.12",
+    "eslint": "^9",
+    "globals": "^14"
+  }
+}
