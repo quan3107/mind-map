@@ -1,4 +1,4 @@
-import type { MindmapNode } from "@/components/mindmap/types";
+import type { MindmapNode } from "@mindmap/shared";
 
 export const MOCK_NODES: Record<string, MindmapNode> = {
   root: {
