@@ -1,30 +1,14 @@
 {
-  "name": "mindmap",
-  "version": "0.1.0",
+  "name": "mind-map",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint . --ignore-pattern .next --ignore-pattern next-env.d.ts"
-  },
-  "dependencies": {
-    "lucide-react": "^0.577.0",
-    "next": "15.5.12",
-    "playwright": "^1.58.2",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "sonner": "^2.0.7"
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "15.5.12",
-    "tailwindcss": "^4",
-    "typescript": "^5"
-  }
+    "turbo": "^2"
+  },
+  "packageManager": "pnpm@9.15.4"
 }
